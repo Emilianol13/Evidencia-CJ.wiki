@@ -1,0 +1,14 @@
+FUNCIONAMIENTO DEL SISTEMA:
+Dentro del manejo, desglose y disposición oportuna del sistema de índole médica, podemos ver reflejado de forma oportuna el correcto grado de usabilidad de las clases que nos permiten mejorar las interacciones con el sistema mediante el correcto implemento de sus métodos como lo son "Doctor", "Paciente", "Cita" y "Administrador". Dicho sistema le permite al usuario disponer de una interacción dinámica, viable e intuitiva con el sector salud de manera regulable y escalable de acorde a sus requerimientos como lo es con el caso de poder darse de alta, agendar una cita y verificar sus datos. Todo esto es posible debido al correcto implemento de un menú y manejo de listas dentro del sistema. 
+
+DIAGRAMA DE FLUJO: 
+El modelo de interacción del sistema de índole médica le permite al usuario visualizar de manera oportuna y viable el grado de usabilidad de las funciones del sistema como lo son los accesos de los cuales dispone dicho dentro de cada clase como lo es con el Paciente que puede verificar la información de los datos dados de alta dentro del sistema en conjunto con el flujo de conectividad entre dichas clases como lo es con el caso del doctor y cita. 
+
+IMPLICACIÓN DE LAS CLASES: 
+Dentro de los modos de acción e interacción dentro del sistema como lo son las clases, disponemos de las siguientes con base a sus respectivos métodos: 
+1) Paciente la cual dispone de los métodos de dar de alta pacientes y visualizar la información de los pacientes implicados dentro del sistema.
+2) Doctor la cual nos ayuda a generar una correcta viabilidad dentro del manejo, disposición y uso de los datos de acceso de los médicos al sistema.
+3) Cita con dicha podremos hacer uso de una agenda para crear, modificar y cancelar citas por parte de los usuarios dentro del sistema. 
+4) Administrador que funge como medio regulador de las funciones y accesos del sistema en conjunto con el uso y disposición de un medio oportuno de inicio de sesión.
+
+ARCHIVO .JAR:
