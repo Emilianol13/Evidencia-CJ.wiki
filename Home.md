@@ -13,6 +13,13 @@ Dentro de los modos de acción e interacción dentro del sistema como lo son las
 4) Administrador que funge como medio regulador de las funciones y accesos del sistema en conjunto con el uso y disposición de un medio oportuno de inicio de sesión.
 ![image](https://github.com/Emilianol13/Evidencia-CJ/assets/125156571/3e9c7274-faf6-44bd-a85e-9e6aad5b9d6d)
 
+PSEUDOCÓDIGO:
+
+![image](https://github.com/Emilianol13/Evidencia-CJ/assets/125156571/c2f051b9-ee56-4ef4-abbf-414294e5a784)
+![image](https://github.com/Emilianol13/Evidencia-CJ/assets/125156571/1a3d520a-5913-4eaa-adf0-d6f09d41823f)
+![image](https://github.com/Emilianol13/Evidencia-CJ/assets/125156571/ffb7784f-9649-416b-8f5b-4e6e1f47ebc7)
+![image](https://github.com/Emilianol13/Evidencia-CJ/assets/125156571/cd525311-f638-468c-a692-13eaf0fba2bb)
+
 
 
 ARCHIVO .JAR:
