@@ -4,11 +4,15 @@ Dentro del manejo, desglose y disposición oportuna del sistema de índole médi
 DIAGRAMA DE FLUJO: 
 El modelo de interacción del sistema de índole médica le permite al usuario visualizar de manera oportuna y viable el grado de usabilidad de las funciones del sistema como lo son los accesos de los cuales dispone dicho dentro de cada clase como lo es con el Paciente que puede verificar la información de los datos dados de alta dentro del sistema en conjunto con el flujo de conectividad entre dichas clases como lo es con el caso del doctor y cita. 
 
+
 IMPLICACIÓN DE LAS CLASES: 
 Dentro de los modos de acción e interacción dentro del sistema como lo son las clases, disponemos de las siguientes con base a sus respectivos métodos: 
 1) Paciente la cual dispone de los métodos de dar de alta pacientes y visualizar la información de los pacientes implicados dentro del sistema.
 2) Doctor la cual nos ayuda a generar una correcta viabilidad dentro del manejo, disposición y uso de los datos de acceso de los médicos al sistema.
 3) Cita con dicha podremos hacer uso de una agenda para crear, modificar y cancelar citas por parte de los usuarios dentro del sistema. 
 4) Administrador que funge como medio regulador de las funciones y accesos del sistema en conjunto con el uso y disposición de un medio oportuno de inicio de sesión.
+![image](https://github.com/Emilianol13/Evidencia-CJ/assets/125156571/3e9c7274-faf6-44bd-a85e-9e6aad5b9d6d)
+
+
 
 ARCHIVO .JAR:
